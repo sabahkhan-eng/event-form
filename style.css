@@ -1,0 +1,276 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f3f4fa;
+    color: #20213a;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    background: white;
+}
+
+header h2 {
+    color: #5636c9;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+    font-size: 14px;
+    color: #888;
+}
+
+nav .active {
+    color: #5636c9;
+    font-weight: bold;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding: 70px 8%;
+}
+
+.event-info {
+    flex: 1;
+}
+
+.event-info h1 {
+    font-size: 45px;
+    color: #5636c9;
+    margin-bottom: 20px;
+}
+
+.event-info h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.event-info p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+    color: #666;
+}
+
+.form-box {
+    background: white;
+    padding: 40px;
+    width: 430px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.07);
+}
+
+.form-box h1 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.form-box p {
+    color: #888;
+    margin-bottom: 25px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+form input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+}
+
+form input:focus {
+    border-color: #5636c9;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #5636c9;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #39229a;
+}
+/* Dropdown and Textarea */
+
+select, textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background: white;
+    font-size: 14px;
+}
+
+textarea {
+    height: 90px;
+    resize: vertical;
+}
+
+select:focus, textarea:focus {
+    outline: none;
+    border-color: #5636c9;
+}
+
+.back-btn {
+    margin-top: 12px;
+    background: #e9e6f8;
+    color: #5636c9;
+}
+
+.back-btn:hover {
+    background: #dcd5f5;
+}
+
+/* Ticket Page */
+
+.ticket-container {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.success-icon {
+    width: 65px;
+    height: 65px;
+    background: #d8f8e5;
+    color: #219653;
+    border-radius: 50%;
+    margin: auto auto 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+}
+
+.ticket-container > h1 {
+    color: #5636c9;
+    margin-bottom: 12px;
+}
+
+.ticket-container > p {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.ticket-card {
+    max-width: 600px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+.ticket-card h2 {
+    color: #5636c9;
+    font-size: 30px;
+}
+
+.ticket-subtitle {
+    color: #888;
+    font-size: 12px;
+    margin: 8px 0 20px;
+}
+
+.ticket-card hr {
+    border: none;
+    border-top: 1px dashed #ccc;
+    margin: 20px 0;
+}
+
+.ticket-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.ticket-details small {
+    color: #888;
+    font-size: 11px;
+}
+
+.ticket-details p {
+    margin-top: 7px;
+    font-weight: bold;
+    color: #292943;
+}
+
+.ticket-container > button {
+    max-width: 280px;
+    margin: 15px 8px 0;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 12px;
+        font-size: 12px;
+    }
+
+    .container {
+        flex-direction: column;
+        padding: 35px 5%;
+    }
+
+    .form-box {
+        width: 100%;
+    }
+
+    .ticket-details {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media print {
+    header,
+    .ticket-container > button,
+    .success-icon,
+    .ticket-container > h1,
+    .ticket-container > p {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    .ticket-container {
+        padding: 20px;
+    }
+
+    .ticket-card {
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+}

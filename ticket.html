@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHNOVA 2027 | Your Ticket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>TECHNOVA 2027</h2>
+    <nav>
+        <span>01 Sign Up</span>
+        <span>02 Registration</span>
+        <span class="active">03 Get Your Ticket</span>
+    </nav>
+</header>
+
+<main class="ticket-container">
+
+    <div class="success-icon">✓</div>
+
+    <h1>Registration Successful!</h1>
+
+    <p>Your spot is reserved. Get ready for an amazing experience!</p>
+
+    <div class="ticket-card">
+
+        <h2>TECHNOVA 2027</h2>
+        <p class="ticket-subtitle">OFFICIAL EVENT TICKET</p>
+
+        <hr>
+
+        <h3 id="ticketName">Participant Name</h3>
+
+        <div class="ticket-details">
+
+            <div>
+                <small>EVENT DATE</small>
+                <p>15 February 2027</p>
+            </div>
+
+            <div>
+                <small>LOCATION</small>
+                <p>Karachi, Pakistan</p>
+            </div>
+
+            <div>
+                <small>TICKET TYPE</small>
+                <p id="displayTicket">Student Pass</p>
+            </div>
+
+            <div>
+                <small>PARTICIPATION</small>
+                <p id="displayParticipation">Physical Attendance</p>
+            </div>
+
+            <div>
+                <small>SESSION</small>
+                <p id="displaySession">Artificial Intelligence</p>
+            </div>
+
+            <div>
+                <small>REGISTRATION ID</small>
+                <p id="registrationId">TN2027-001</p>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <h3>See You At TECHNOVA 2027!</h3>
+
+    </div>
+
+    <button onclick="window.print()">Download / Print Ticket</button>
+
+    <button onclick="location.href='index.html'" class="back-btn">
+        Back to Home
+    </button>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

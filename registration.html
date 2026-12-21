@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHNOVA 2027 | Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>TECHNOVA 2027</h2>
+    <nav>
+        <span>01 Sign Up</span>
+        <span class="active">02 Registration</span>
+        <span>03 Get Your Ticket</span>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="event-info">
+        <h1>Almost There!</h1>
+        <h2>Customize Your Experience.</h2>
+        <p>Select your preferences and complete your event registration.</p>
+        <p>📅 15 February 2027</p>
+        <p>📍 Karachi, Pakistan</p>
+    </section>
+
+    <section class="form-box">
+
+        <h1>Registration Details</h1>
+        <p>Choose your event preferences.</p>
+
+        <form id="registrationForm">
+
+            <label>Participation Type</label>
+            <select id="participation" required>
+                <option value="">Select participation</option>
+                <option>Physical Attendance</option>
+                <option>Online Attendance</option>
+            </select>
+
+            <label>Ticket Category</label>
+            <select id="ticketType" required>
+                <option value="">Select ticket</option>
+                <option>General Admission</option>
+                <option>Student Pass</option>
+                <option>VIP Pass</option>
+            </select>
+
+            <label>Choose Your Session</label>
+            <select id="session" required>
+                <option value="">Select session</option>
+                <option>Artificial Intelligence</option>
+                <option>Web Development</option>
+                <option>Robotics</option>
+                <option>Cybersecurity</option>
+            </select>
+
+            <label>Special Requirements</label>
+            <textarea id="requirements"
+            placeholder="Any special requirements?"></textarea>
+
+            <button type="submit">Complete Registration →</button>
+
+        </form>
+
+        <button type="button" onclick="history.back()" class="back-btn">
+            ← Back
+        </button>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
